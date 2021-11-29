@@ -12,19 +12,19 @@ Install throught composer `composer require plokko/querable-resource`
 * **formAction(string $action)** - Set the form action, defaults to ''
 * **column(string $name)** - Declares or retrieve a column by name
 * **removeColumn(string $name)** - Removes a column by name
+* **setDefaultSortBy(array $attr)** - Array of default sorting order (Ex. ['field1',['field2','desc'],]
+* **setBaseLangFile(string $attr)** - Set the translation file for label, the file (or field) should contain an array with field name as key and labels as values
+* **selectFields(array|null $fields)** - Explicitly set selected fields (ex. ['id',DB::raw('count(id)'),...])
 * **autoSelect(boolean $enabled)** - Enables or disable auto select field generation
-* **()** -
-* **()** -
-* **()** -
 * **()** -
 * **()** -
 
 ### Methods
 
-* **render()** - Returns the table
-* **renderAttr()** - Returns the table attributes
-* **renderBody()** - Returns the table body
-
+* **render()** - Returns the table (render in view)
+* **renderAttr()** - Returns the table attributes (render in view)
+* **renderBody()** - Returns the table body (render in view)
+* **getHeaders()** - Returns the headers as an array
 
 ## Column options
 
