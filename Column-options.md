@@ -15,4 +15,4 @@
 * **filter(string|boolean|Closure $condition='=',null|string|\Illuminate\Database\Query\Expression $field=null)** - Makes the column filterable, $condition specifies the [condition](https://github.com/plokko/resource-query/wiki/Filtering#defining-filters) to use and $field specifies the field to use (defaults to base field if null)
 
 
-* **remove()** - Alias of *removeColumn('<column-name>')*, removes the column
+* **remove()** - Alias of *removeColumn('\<column-name>')*, removes the column
