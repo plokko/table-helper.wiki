@@ -16,8 +16,6 @@ Install throught composer `composer require plokko/querable-resource`
 * **setBaseLangFile(string $attr)** - Set the translation file for label, the file (or field) should contain an array with field name as key and labels as values
 * **selectFields(array|null $fields)** - Explicitly set selected fields (ex. ['id',DB::raw('count(id)'),...])
 * **autoSelect(boolean $enabled)** - Enables or disable auto select field generation
-* **()** -
-* **()** -
 
 ### Methods
 
